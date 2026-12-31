@@ -5,6 +5,8 @@
 
 **CMU 15-112 Term Project | Fall 2026**
 
+[🎬 Watch Gameplay Demo](https://drive.google.com/file/d/12sUHC0wtvjjGmwNbQinw2QTiD5xR-4Z_/view?usp=sharing)
+
 ## Overview
 
 Jieyin is a Python-based, webcam-controlled spellcasting game inspired by Chinese ink-wash painting, Xianxia mythology, and the Five Elements (五行).
